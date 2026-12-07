@@ -27,4 +27,4 @@ Through building this portfolio, I am developing skills in:
 *   Using Git and GitHub for version control on scientific projects.
 
 ---
-*Created by [Your Name] | High School Class of [Year]*
+*Created by [Kiruba CV] | High School Class of [2026-28]*
