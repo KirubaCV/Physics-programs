@@ -1,30 +1,43 @@
-# Computational Physics Portfolio
+# Computational Physics Portfolio — Kiruba CV
 
-Welcome! This repository serves as my independent computational physics portfolio. 
+Two independent projects. Each starts from a physical question, derives the
+governing equations by hand (then verifies them symbolically), integrates or
+diagonalizes numerically, and validates the result against limiting cases and
+real parameters. Code is the check on the derivation, not a substitute for it.
 
-Rather than relying solely on analytical pen-and-paper mathematics, I use Python to numerically simulate, visualize, and analyze complex physics problems. The projects here are inspired by classic physics texts, specifically focusing on the rigorous problems found in **David Morin's** *Introduction to Classical Mechanics* and **David J. Griffiths'** *Introduction to Electrodynamics*.
+## Projects
 
-## 🎯 Objective
-The goal of this repository is to bridge the gap between theoretical physics and practical computation. I am using these projects to build a deeper understanding of physical systems by translating differential equations and quantum states into code that can be simulated and visualized.
+### 1. tidal-lagrange — Can tidal dissipation alone drive Mercury into 3:2?
+Rotating-frame Lagrangian for a triaxial body on an eccentric orbit, with
+gravitational-gradient torque and constant-time-lag dissipation. Coupled
+spin–orbit integration, run with JPL orbital elements for Mercury and
+Didymos–Dimorphos. Outputs: despinning curves, phase portrait, capture map.
+Validation: angular-momentum conservation, point-mass limit (B=A → τ=0),
+Mercury 3:2 recovery.
 
-## 🛠️ Tools Used
-*   **Language:** Python 3
-*   **Libraries:** NumPy (numerical arrays), SciPy (integration/solvers), Matplotlib (visualization)
-*   **Environment:** Jupyter Notebooks
+### 2. hall-crystal-band — Does tight-binding reproduce graphene's Dirac cone
+### and the Hall sign reversal?
+Tight-binding Hamiltonians (1D chain, square, honeycomb, triangular, simple
+cubic), Bloch bands, Fermi contours, semiclassical Boltzmann transport, and
+Hall-coefficient fitting on synthetic-with-ground-truth data.
+Validation: free-electron → Drude R_H, Dirac slope → analytical v_F, fitted
+n and μ recover injected ground truth.
 
-## 📂 Project Directory
+## Repository layout
+- `derivation/` — handwritten derivations + SymPy verification scripts
+- `src/` — physics and numerics, separated
+- `tests/` — validation gates (the limiting-case checks above)
+- `data/` — JPL elements / Hall datasets, with source citations
+- `figures/` — outputs, each with a one-line interpretation
+- `results/` — 3-page writeup per project
 
-*(I will update this section as I complete each independent program.)*
+## Tools
+Python 3, NumPy, SciPy, SymPy, Matplotlib, Jupyter.
 
-*   **[Project 1 Title]** - [Brief 1-sentence description of what it does]. 
-*   **[Project 2 Title]** - [Brief 1-sentence description of what it does].
-*   **[Bonus Project Title]** - [Brief 1-sentence description of what it does].
+## Status
+- [x] tidal-lagrange — core integration + Mercury run
+- [ ] tidal-lagrange — capture map, binary-asteroid run
+- [x] hall-crystal-band — band structures + Dirac validation
+- [ ] hall-crystal-band — Boltzmann Hall + data fitting
 
-## 🧠 Key Takeaways
-Through building this portfolio, I am developing skills in:
-*   Translating theoretical equations into numerical algorithms.
-*   Structuring code to handle complex simulations and generate clear data visualizations.
-*   Using Git and GitHub for version control on scientific projects.
-
----
-*Created by Kiruba CV | High School Class of 2026-28*
+*Kiruba CV — high school, class of 2026–28*
