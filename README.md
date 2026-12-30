@@ -35,9 +35,9 @@ n and μ recover injected ground truth.
 Python 3, NumPy, SciPy, SymPy, Matplotlib, Jupyter.
 
 ## Status
-- [x] tidal-lagrange — core integration + Mercury run
+- [ ] tidal-lagrange — core integration + Mercury run
 - [ ] tidal-lagrange — capture map, binary-asteroid run
-- [x] hall-crystal-band — band structures + Dirac validation
+- [ ] hall-crystal-band — band structures + Dirac validation
 - [ ] hall-crystal-band — Boltzmann Hall + data fitting
 
 *Kiruba CV — high school, class of 2026–28*
